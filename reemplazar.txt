@@ -1,0 +1,56 @@
+FISICO
+--------------------------------------------------
+
+;FQName=Oracle::table;
+;FQName=EAUML::table;
+
+;FQName=Oracle::column;
+;FQName=EAUML::column;
+
+Al final eliminar desde "Attribute Clustering" hasta "XMLType Virtual Columns" dejar "Owner" y "Tablespace"
+
+^\s*<UML:TaggedValue tag="Automatic Generation".*?/>.*?^\s*<UML:TaggedValue tag="Visibility Specification".*?/>\r?\n
+
+--Cuando tenga flechas
+<UML:TaggedValue tag="direction" value="Unspecified"/>
+<UML:TaggedValue tag="direction" value="Source -&gt; Destination"/>\r\n\t\t\t\t\t\t\t\t<UML:TaggedValue tag="lb" value="0..*"/>\r\n\t\t\t\t\t\t\t\t<UML:TaggedValue tag="rb" value="1"/>
+
+<UML:AssociationEnd visibility="public" name="FK_
+<UML:AssociationEnd visibility="public" multiplicity="0..*" name="FK_
+
+<UML:AssociationEnd visibility="public" name="PK_
+<UML:AssociationEnd visibility="public" multiplicity="1" name="PK_
+
+;FQName=Oracle::FK;
+;FQName=EAUML::FK;
+
+;FQName=Oracle::PK;
+;FQName=EAUML::PK;
+
+--------------------------------------------------
+
+LOGICO
+--------------------------------------------------
+<UML:Stereotype name="table"/>
+
+<UML:TaggedValue tag="stereotype" value="table"/>
+
+<UML:Stereotype name="column"/>
+
+<UML:TaggedValue tag="stereotype" value="column"/>
+
+^.*;FQName=Oracle::table;.*(\r?\n)?
+
+^.*;FQName=Oracle::column;.*(\r?\n)?
+
+Al final eliminar desde "Attribute Clustering" hasta "XMLType Virtual Columns"
+
+^\s*<UML:TaggedValue tag="Automatic Generation".*?/>.*?^\s*<UML:TaggedValue tag="Visibility Specification".*?/>\r?\n
+
+--------------------------------------------------
+
+AMBOS
+--------------------------------------------------
+"C:\Users\angel.nepo_bluetab\Downloads\Portabilidad\data.ddl"
+""
+--------------------------------------------------
